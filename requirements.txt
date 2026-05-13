@@ -1,0 +1,7 @@
+langchain-core
+asyncio
+uvicorn
+fastapi
+langchain-google-genai
+pydantic
+tenacity
